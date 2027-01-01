@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   schedule:
-    uses: miracum/.github/.github/workflows/standard-schedule.yaml@217f0425b4039ca66596aeb30b6461e2511a0e09 # v1.30.1
+    uses: miracum/.github/.github/workflows/standard-schedule.yaml@e8c5415311bc15d1e4110b2e23c71e336b121253 # v1.33.2
     permissions:
       contents: read
       issues: write
