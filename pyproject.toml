@@ -5,7 +5,7 @@ description = "Reads FHIR bundles from Kafka, encodes them using the Pathling en
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "pathling==9.8.0",
+    "pathling==10.0.0",
     "delta-spark==4.3.1",
     "typed-settings[attrs]==25.3.0",
     "loguru==0.7.3",
