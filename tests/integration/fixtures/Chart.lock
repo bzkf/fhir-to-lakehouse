@@ -7,9 +7,9 @@ dependencies:
   version: 1.11.4
 - name: seaweedfs
   repository: https://seaweedfs.github.io/seaweedfs/helm
-  version: 4.51.0
+  version: 4.58.0
 - name: akhq
   repository: https://akhq.io/
-  version: 0.27.0
-digest: sha256:b52854945c30ec4d7a2d676f4faa1babb2e2d5a16019a76a4e2df7e72ad5b77e
-generated: "2026-10-30T09:37:50.359286044Z"
+  version: 0.29.2
+digest: sha256:d980265b3b12db99f48e4d521a5f173de6340e436987f517ae8fa96459f18605
+generated: "2027-01-02T17:17:27.053744659Z"

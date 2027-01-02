@@ -1,7 +1,7 @@
 # kics-scan ignore
 services:
   metastore-db:
-    image: docker.io/library/postgres:18.4@sha256:3a82e1f56c8f0f5616a11103ac3d47e632c3938698946a7ad26da0df1334744a
+    image: docker.io/library/postgres:18.7@sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc
     restart: unless-stopped
     environment:
       POSTGRES_USER: hive
@@ -9,7 +9,7 @@ services:
       POSTGRES_DB: metastore
 
   hive-metastore:
-    image: ghcr.io/miracum/util-images/hive-metastore:v1.4.3@sha256:91f6a16a2d80911f5cf1e411bb36590df763269f3ff1efbff4f811eb63d56483
+    image: ghcr.io/miracum/util-images/hive-metastore:v1.4.7@sha256:8f9ce5737d86f52e4f5efbe3a529214f6e99693e134152ea6cc16f7146ba88d3
     ipc: none
     security_opt:
       - "no-new-privileges:true"
